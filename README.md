@@ -18,6 +18,7 @@ Key Concepts
 * Epsilon-Greedy Exploration
 * Bellman Equation
 * Model Checkpointing
+* loss calculation
 
 Project Structure 
 
