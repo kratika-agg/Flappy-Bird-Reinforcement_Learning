@@ -79,7 +79,7 @@ python agent.py <hyperparameter_set>
 
 Run evaluation after the trained model checkpoint has been generated.
 
-Model Training and evaluation 
+Model Training 
 
 The agent was trained using the DQN training pipeline. Model checkpoints and training logs are generated locally in the runs/ directory and excluded from version control.
 
