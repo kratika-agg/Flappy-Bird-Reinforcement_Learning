@@ -59,7 +59,7 @@ source .venv/bin/activate
 python -m pip install --upgrade pip
 pip install torch gymnasium flappy-bird-gymnasium pygame pyyaml
 
-Running the Project and showing Workflow
+Running the Project 
 
 1. Launch the Game
 
