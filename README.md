@@ -10,7 +10,7 @@ Tech Stack and components
 * Game Interface: Pygame
 * Configuration: YAML
 
-Key Concepts 
+Key Concepts and Key Features
 
 * Deep Q-Network (DQN)
 * Experience Replay
