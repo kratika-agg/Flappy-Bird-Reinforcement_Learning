@@ -35,7 +35,7 @@ Local Setup and Installation
 
 Follow these steps to run the project locally.
 
-1. Clone the Repository
+1. Clone the Repository and save it
 
 git clone https://github.com/kratika-agg/Flappy-Bird-Reinforcement-Learning.git
 cd Flappy-Bird-Reinforcement-Learning
